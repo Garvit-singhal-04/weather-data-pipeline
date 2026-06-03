@@ -1,0 +1,12 @@
+/venv
+
+
+.env
+
+
+
+raw_data.json
+
+
+__pycache__/
+*.pyc
